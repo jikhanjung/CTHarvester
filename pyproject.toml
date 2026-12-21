@@ -47,7 +47,7 @@ dependencies = [
     # on its own, so the markers are gone.
     "pyqt5>=5.15.0,<6.0.0",
     "pyopengl>=3.1.5,<4.0.0",
-    "pyopengl-accelerate>=3.1.5,<4.0.0",
+    "pyopengl-accelerate>=3.1.5,<5.0.0",
     "superqt>=0.6.0,<1.0.0",
     # Image Processing
     # Floor is 13.0.0: Pillow 12.3.0 carries 39 known advisories (PYSEC-2026-4326
